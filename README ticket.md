@@ -2,7 +2,7 @@
 [pk] phon.no
    Member_name
 
-# 티켓(ticket)
+# 티케트(ticket)
 [pk]ticket_no
 [Fk] phon.no
 Momber_name
